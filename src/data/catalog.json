@@ -1945,20 +1945,30 @@
   ]
  },
  {
-  "slug": "hugoboss-unlimited",
-  "name": "Unlimited",
+  "slug": "hugo-boss-unlimited",
+  "name": "Hugo Boss Unlimited",
   "brand": "Hugo Boss",
   "type": "ORIGINAL",
   "gender": "Hombre",
   "line": "Diseñador",
-  "family": "",
-  "groups": [],
-  "occasions": [],
-  "season": "Todo el año",
-  "short": "",
-  "description": "",
+  "family": "Cítrica frutal",
+  "groups": [
+   "Fresco",
+   "Cítrico",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Día",
+   "Oficina",
+   "Cita"
+  ],
+  "season": "Todo el año, Clima cálido",
+  "short": "Menta, piña y cítricos",
+  "description": "Una fragancia fresca, aromática y masculina que combina la energía de la menta y los cítricos con un corazón frutal de piña y especias. Su fondo amaderado y almizclado aporta profundidad, elegancia y una sensación de frescura duradera. Ideal para hombres dinámicos que buscan transmitir seguridad y vitalidad.",
   "notes": {
-   "main": ""
+   "top": "Toronja · Menta · Hojas de violenta",
+   "heart": "Piña · Canela · Rosa",
+   "base": "Almizcle blanco · Sándalo · Ládano"
   },
   "sizes": [
    {
@@ -1966,6 +1976,9 @@
     "price": 320000
    }
   ],
-  "images": []
+  "images": [
+   "perfumes/hugo-boss-unlimited-c8c09c",
+   "perfumes/hugo-boss-unlimited-30d7c7"
+  ]
  }
 ]

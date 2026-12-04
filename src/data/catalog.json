@@ -1732,7 +1732,7 @@
  },
  {
   "slug": "mayar",
-  "name": "Mayar",
+  "name": "Lattafa Mayar",
   "brand": "Lattafa",
   "type": "ORIGINAL",
   "gender": "Mujer",
@@ -2020,7 +2020,7 @@
  },
  {
   "slug": "moschino-toy-2",
-  "name": "Toy 2",
+  "name": "Moschino Toy 2",
   "brand": "Moschino",
   "type": "ORIGINAL",
   "gender": "Mujer",
@@ -2054,6 +2054,43 @@
   "images": [
    "perfumes/moschino-toy-2-1e9194",
    "perfumes/moschino-toy-2-47fb73"
+  ]
+ },
+ {
+  "slug": "game-of-spades-wildcard",
+  "name": "Game Of Spades Wildcard",
+  "brand": "Jo Milano Paris",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Nicho",
+  "family": "Almizcle floral amaderado ámbar avainillada",
+  "groups": [
+   "Floral",
+   "Amaderado",
+   "Cítrico"
+  ],
+  "occasions": [
+   "Día",
+   "Noche",
+   "Oficina"
+  ],
+  "season": "Otoño, Primavera, Invierno, Todo el año",
+  "short": "Bergamota, manzana, vainilla y ámbar gris",
+  "description": "Una fragancia sofisticada y envolvente que combina la frescura cítrica de la bergamota con la suavidad floral y el toque jugoso de la manzana. Su corazón de ambroxan y vainilla aporta una dulzura cremosa y moderna, mientras que su fondo de haba tonka, maderas y ámbar gris deja una estela cálida, elegante y cautivadora.",
+  "notes": {
+   "top": "Notas florales · Bergamota · Cilantro",
+   "heart": "Manzana · Ambroxan · Vainilla",
+   "base": "Notas amaderadas · Haba tonka · Ámbar gris"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 380000
+   }
+  ],
+  "images": [
+   "perfumes/game-of-spades-wildcard-72e2e2",
+   "perfumes/game-of-spades-wildcard-b6fd38"
   ]
  }
 ]

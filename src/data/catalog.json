@@ -2115,7 +2115,7 @@
   "notes": {
    "top": "Aceite de naranja · Bergamota · Piña · Limón · Pimienta · Toronja",
    "heart": "Lavanda · Caramelo · Geranio · Ylang-ylang",
-   "base": "Aceite de naranja · Bergamota · Piña · Limón · Pimienta · Toronja"
+   "base": "Ámbar · Almizcle · Cedro · Vetiver · Pachulí · Cuero"
   },
   "sizes": [
    {
@@ -2123,6 +2123,44 @@
     "price": 320000
    }
   ],
-  "images": []
+  "images": [
+   "perfumes/armaf-eter-arabian-sky-0e9089",
+   "perfumes/armaf-eter-arabian-sky-0b7836"
+  ]
+ },
+ {
+  "slug": "rasasi-hawas-tropical",
+  "name": "Hawas Tropical",
+  "brand": "Rasasi",
+  "type": "ORIGINAL",
+  "gender": "Hombre",
+  "line": "Árabe",
+  "family": "Aromática verde frutal amaderada",
+  "groups": [
+   "Dulce",
+   "Fresco",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano",
+  "short": "Coco, higo, menta y jengibre",
+  "description": "Una fragancia masculina fresca, tropical y envolvente que combina la cremosidad del agua de coco con el carácter verde del higo y el toque estimulante del jengibre. En su corazón, el coco cremoso y el higo maduro se fusionan con la frescura de la menta, creando una sensación exótica y revitalizante. Su fondo de sándalo, haba tonka y almizcle aporta calidez, suavidad y profundidad. Ideal para hombres que buscan un aroma fresco, moderno y diferente.",
+  "notes": {
+   "top": "Agua de coco · Hojas de higuera · Jengibre",
+   "heart": "Coco · Higo · Menta",
+   "base": "Sándalo · Haba tonka · Almizcle"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 280000
+   }
+  ],
+  "images": [
+   "perfumes/rasasi-hawas-tropical-111db4",
+   "perfumes/rasasi-hawas-tropical-a89db5"
+  ]
  }
 ]

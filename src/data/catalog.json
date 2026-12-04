@@ -1980,5 +1980,39 @@
    "perfumes/hugo-boss-unlimited-c8c09c",
    "perfumes/hugo-boss-unlimited-30d7c7"
   ]
+ },
+ {
+  "slug": "carolina-herrera-la-bomba",
+  "name": "La Bomba",
+  "brand": "Carolina Herrea",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Diseñador",
+  "family": "Floral frutal ambarada",
+  "groups": [
+   "Floral",
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Día",
+   "Noche",
+   "Cita"
+  ],
+  "season": "Todo el año, Clima cálido",
+  "short": "Pitaya, peonía cereza y vainilla",
+  "description": "Una fragancia femenina, vibrante y exuberante que combina la dulzura tropical de la pitaya exótica con la elegancia floral de la peonía cereza y el frangipani rojo. Su fondo de vainilla solar aporta una calidez envolvente, dulce y sensual. Una composición radiante y sofisticada que transmite alegría, libertad y feminidad.",
+  "notes": {
+   "top": "Pitaya exótica",
+   "heart": "Peonía cereza · Frangipani rojo",
+   "base": "Vainilla solar"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 560000
+   }
+  ],
+  "images": []
  }
 ]

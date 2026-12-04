@@ -1983,8 +1983,8 @@
  },
  {
   "slug": "hugo-boss-unlimited-2-0",
-  "name": "Hugo Boss Unlimited",
-  "brand": "Hugo Boss",
+  "name": "Hugo Boss Unlimited bose",
+  "brand": "Hugo Bosses",
   "type": "ORIGINAL",
   "gender": "Hombre",
   "line": "Diseñador",
@@ -2014,8 +2014,7 @@
    }
   ],
   "images": [
-   "perfumes/hugo-boss-unlimited-c8c09c",
-   "perfumes/hugo-boss-unlimited-30d7c7"
+   "perfumes/hugo-boss-unlimited-c8c09c"
   ]
  }
 ]

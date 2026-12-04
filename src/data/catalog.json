@@ -2009,10 +2009,51 @@
   },
   "sizes": [
    {
-    "ml": 100,
+    "ml": 80,
     "price": 560000
    }
   ],
-  "images": []
+  "images": [
+   "perfumes/carolina-herrera-la-bomba-d82c8e",
+   "perfumes/carolina-herrera-la-bomba-dff236"
+  ]
+ },
+ {
+  "slug": "moschino-toy-2",
+  "name": "Toy 2",
+  "brand": "Moschino",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Diseñador",
+  "family": "Floral afrutada amaderada almizclada",
+  "groups": [
+   "Floral",
+   "Cítrico",
+   "Fresco",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Día",
+   "Oficina",
+   "Cita"
+  ],
+  "season": "Todo el año, Clima cálido",
+  "short": "Manzana verde, mandarina, magnolia",
+  "description": "Una fragancia femenina, fresca y luminosa que combina la jugosidad de la manzana verde y la mandarina con un delicado corazón floral de peonía, jazmín y grosella blanca. Su fondo de almizcle, sándalo y maderas ambaradas aporta suavidad, elegancia y una calidez envolvente. Una composición alegre, moderna y versátil, ideal para mujeres que disfrutan de aromas frescos y sofisticados.",
+  "notes": {
+   "top": "Mandarina · Manzana granny smith · Magnolia",
+   "heart": "Jazmin · Peonía · Grosella blanca",
+   "base": "Maderas ambaradas · Sándalo · Almizcle"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 300000
+   }
+  ],
+  "images": [
+   "perfumes/moschino-toy-2-1e9194",
+   "perfumes/moschino-toy-2-47fb73"
+  ]
  }
 ]

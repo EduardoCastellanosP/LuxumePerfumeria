@@ -8,9 +8,23 @@ const { render, staticPaths } = await import(pathToFileURL(path.resolve('dist-se
 const { SITE } = await import('./site.mjs')
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
 
+// Precarga de las fuentes que se ven de entrada (evita que el texto cambie de tamaño al cargar)
+const assets = fs.readdirSync(path.join(dist, 'assets'))
+const FONTS = ['cormorant-garamond-latin-400-normal', 'cormorant-garamond-latin-400-italic', 'jost-latin-400-normal', 'jost-latin-300-normal']
+const fontPreload = FONTS.map((n) => assets.find((f) => f.startsWith(n) && f.endsWith('.woff2')))
+  .filter(Boolean)
+  .map((f) => `<link rel="preload" as="font" type="font/woff2" href="/assets/${f}" crossorigin />`)
+  .join('\n    ')
+
+// Precarga de la foto de portada propia (solo en el inicio), si existe en public/img/brand
+const HERO = fs.existsSync(path.join(dist, 'img/brand/hero-480.avif'))
+  ? `<link rel="preload" as="image" type="image/avif" fetchpriority="high" imagesrcset="${[480, 800, 1200, 1600].map((w) => `/img/brand/hero-${w}.avif ${w}w`).join(', ')}" imagesizes="100vw" />`
+  : ''
+
 const write = (url, file) => {
   const { html, head } = render(url)
-  const out = template.replace('<!--app-head-->', head).replace('<!--app-html-->', html)
+  const extra = fontPreload + (url === '/' && HERO ? `\n    ${HERO}` : '')
+  const out = template.replace('<!--app-head-->', `${head}\n    ${extra}`).replace('<!--app-html-->', html)
   fs.mkdirSync(path.dirname(file), { recursive: true })
   fs.writeFileSync(file, out)
 }

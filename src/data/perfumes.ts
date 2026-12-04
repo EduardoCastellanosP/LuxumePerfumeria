@@ -34,14 +34,18 @@ export type Perfume = {
 }
 
 const U = 'https://images.unsplash.com/photo-'
+// Fotos propias de la página encontradas al construir (las detecta Vite en public/img/brand)
+const HAS_BRAND = Object.keys(import.meta.glob('/public/img/brand/*-480.webp')).map((f) => f.split('/').pop()!.replace('-480.webp', ''))
+// Si existen en public/img/brand (npm run images:marca), se usan las fotos propias; si no, las de Unsplash.
+const own = (name: string, remote: string) => (HAS_BRAND.includes(name) ? `brand/${name}` : remote)
 export const photos = {
-  silk: `${U}1518893063132-36e46dbe2428`,
-  hero: `${U}1608528577891-eb055944f2e7`,
+  silk: own('silk', `${U}1518893063132-36e46dbe2428`),
+  hero: own('hero', `${U}1608528577891-eb055944f2e7`),
   noir: `${U}1585218334450-afcf929da36e`,
   black: `${U}1594035910387-fea47794261f`,
   blue: `${U}1615160460366-2c9a41771b51`,
   red: `${U}1720423738890-37689a6f6b95`,
-  glass: `${U}1598634222670-87c5f558119c`,
+  glass: own('glass', `${U}1598634222670-87c5f558119c`),
   gold: `${U}1588405748880-12d1d2a59f75`,
 }
 const sample = [photos.noir, photos.red, photos.black, photos.blue, photos.glass, photos.gold, photos.hero]

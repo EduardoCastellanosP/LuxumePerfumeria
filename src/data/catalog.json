@@ -2092,5 +2092,37 @@
    "perfumes/game-of-spades-wildcard-72e2e2",
    "perfumes/game-of-spades-wildcard-b6fd38"
   ]
+ },
+ {
+  "slug": "armaf-eter-arabian-sky",
+  "name": "Eter Arabian Sky",
+  "brand": "Armaf",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Amaderada aromática cítrica especiada",
+  "groups": [
+   "Cítrico",
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Otoño",
+  "short": "Piña, cítricos, lavanda y caramelo",
+  "description": "Una fragancia vibrante y sofisticada que abre con una explosión cítrica y frutal de naranja, bergamota, limón, toronja y piña, acompañada de un toque especiado de pimienta. Su corazón combina la frescura aromática de la lavanda y el geranio con la sensualidad floral del ylang-ylang y la dulzura del caramelo. Finalmente, revela un fondo profundo y elegante de ámbar, cuero, almizcle, cedro, vetiver y pachulí, creando una estela cálida, refinada y envolvente.",
+  "notes": {
+   "top": "Aceite de naranja · Bergamota · Piña · Limón · Pimienta · Toronja",
+   "heart": "Lavanda · Caramelo · Geranio · Ylang-ylang",
+   "base": "Aceite de naranja · Bergamota · Piña · Limón · Pimienta · Toronja"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 320000
+   }
+  ],
+  "images": []
  }
 ]

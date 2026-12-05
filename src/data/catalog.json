@@ -2162,5 +2162,35 @@
    "perfumes/rasasi-hawas-tropical-111db4",
    "perfumes/rasasi-hawas-tropical-79c3c3"
   ]
+ },
+ {
+  "slug": "jean-lowe-inmortal",
+  "name": "Jean Lowe Inmortal",
+  "brand": "Maison Alhambra",
+  "type": "ORIGINAL",
+  "gender": "Hombre",
+  "line": "Árabe",
+  "family": "Cítrica aromática ambarada acuática",
+  "groups": [
+   "Cítrico"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano",
+  "short": "Pomelo, jengibre, bergamota y ambroxan",
+  "description": "Una fragancia masculina fresca, elegante y sofisticada que combina la intensidad cítrica del pomelo y la bergamota con el toque estimulante y especiado del jengibre. Su corazón aromático incorpora romero, salvia, geranio y notas acuáticas que evocan frescura y limpieza. Finalmente, su fondo de ambroxan, ámbar y ládano aporta profundidad, calidez y una estela moderna y envolvente.",
+  "notes": {
+   "top": "Jengibre · Pomelo · Bergamota",
+   "heart": "Romero · Notas acuáticas · Salvia · Geranio",
+   "base": "Ambroxan · Ámbar · Ládano"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 260000
+   }
+  ],
+  "images": []
  }
 ]

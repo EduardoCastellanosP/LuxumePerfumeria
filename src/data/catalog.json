@@ -2212,11 +2212,13 @@
   "occasions": [
    "Oficina"
   ],
-  "season": "Todo el año",
-  "short": "",
-  "description": "",
+  "season": "Primavera, Verano, Otoño",
+  "short": "Bergamota,  enebro, té blanco y sándalo",
+  "description": "Una fragancia elegante y sofisticada que abre con la frescura vibrante del limón, la bergamota y las bayas de enebro, acompañadas por el carácter herbal de la salvia. En su corazón, el té blanco, el cardamomo, el sándalo y el incienso de olíbano crean una composición aromática, especiada y refinada. Su fondo de ámbar gris, cashmeran, pachulí y cedro aporta profundidad, calidez y una estela amaderada de gran personalidad.",
   "notes": {
-   "main": ""
+   "top": "Limón · Bergamota · Bayas de enebro · Salvia esclarea",
+   "heart": "Cardamomo · Té blanco · Sándalo · Olíbano",
+   "base": "Ámbar gris · Cashmeran · Pachulí · Cedro"
   },
   "sizes": [
    {
@@ -2224,6 +2226,79 @@
     "price": 260000
    }
   ],
-  "images": []
+  "images": [
+   "perfumes/lattafa-emeer-ceede4",
+   "perfumes/lattafa-emeer-9e903a"
+  ]
+ },
+ {
+  "slug": "rasasi-hawas-black",
+  "name": "Hawas Black",
+  "brand": "Rasasi",
+  "type": "ORIGINAL",
+  "gender": "Hombre",
+  "line": "Árabe",
+  "family": "Amaderada cítrica frutal chipre",
+  "groups": [
+   "Amaderado",
+   "Cítrico",
+   "Dulce"
+  ],
+  "occasions": [
+   "Oficina",
+   "Noche"
+  ],
+  "season": "Primavera, Otoño, Invierno, Verano",
+  "short": "Piña, bergamota, pomelo, pachulí y musgo de roble",
+  "description": "Una fragancia masculina intensa y sofisticada que combina la frescura cítrica de la bergamota y el pomelo con la jugosidad tropical de la piña. Su corazón de pachulí, cedro y jazmín aporta carácter, profundidad y elegancia. Finalmente, el musgo de roble, las notas amaderadas y el ámbar construyen un fondo cálido, terroso y envolvente que deja una estela masculina y distinguida.",
+  "notes": {
+   "top": "Bergamota · Piña · Pomelo",
+   "heart": "Pachulí · Cedro · Jazmín",
+   "base": "Musgo de roble · Notas amaderadas · Ámbar"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 280000
+   }
+  ],
+  "images": [
+   "perfumes/rasasi-hawas-black-869027",
+   "perfumes/rasasi-hawas-black-1d3b7a"
+  ]
+ },
+ {
+  "slug": "bharara-rome-paradox",
+  "name": "Rome Paradox",
+  "brand": "Bharara",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Diseñador",
+  "family": "Floral frutal cítrica ambarada avainillada",
+  "groups": [
+   "Cítrico",
+   "Dulce"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Otoño",
+  "short": "Pera, bergamota, flores blancas, vainilla y caramelo",
+  "description": "Una fragancia femenina, luminosa y sofisticada que combina la frescura cítrica de la bergamota y la dulzura jugosa de la pera con un delicado corazón de flores blancas, azahar, neroli y heliotropo. Su fondo de vainilla, caramelo, ámbar y almizcle blanco aporta una dulzura cremosa, cálida y envolvente. Una composición elegante y femenina que transmite sensualidad, delicadeza y personalidad.",
+  "notes": {
+   "top": "Bergamota · Cítricos · Grosella negra · Naranja dulce · Pera",
+   "heart": "Flores blancas · Lirio de los valles · Heliotropo · Flor de azahar",
+   "base": "Ámbar · Ámbar gris · Almizcle · Vainilla · Caramelo"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 230000
+   }
+  ],
+  "images": [
+   "perfumes/bharara-rome-paradox-99d981",
+   "perfumes/bharara-rome-paradox-044a31"
+  ]
  }
 ]

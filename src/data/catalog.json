@@ -2379,13 +2379,21 @@
   "gender": "Unisex",
   "line": "Árabe",
   "family": "Frutal cítrica ambarada amaderada aromática",
-  "groups": [],
-  "occasions": [],
-  "season": "Todo el año",
-  "short": "",
-  "description": "",
+  "groups": [
+   "Cítrico",
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Otoño",
+  "short": "Piña, naranja, pomelo, lavanda y haba tonka",
+  "description": "Una fragancia luminosa y envolvente que combina la dulzura tropical de la piña con la frescura cítrica de la naranja y el pomelo. Su corazón revela una mezcla elegante de lavanda, raíz de iris y ámbar, que aporta un carácter aromático y ligeramente empolvado. Finalmente, su fondo de haba tonka, almizcle, pachulí y cashmeran crea una estela cálida, cremosa y sofisticada. Una composición moderna que evoca la frescura y el ambiente soleado de la costa.",
   "notes": {
-   "main": ""
+   "top": "Piña · Naranja · Pomelo",
+   "heart": "Ámbar · Raíz de iris · Lavanda",
+   "base": "Haba tonka · Almizcle · Pachulí · Cashmeran"
   },
   "sizes": [
    {
@@ -2393,6 +2401,9 @@
     "price": 250000
    }
   ],
-  "images": []
+  "images": [
+   "perfumes/rasasi-hawas-malibu-1241fe",
+   "perfumes/rasasi-hawas-malibu-7f26e1"
+  ]
  }
 ]

@@ -2300,5 +2300,99 @@
    "perfumes/bharara-rome-paradox-99d981",
    "perfumes/bharara-rome-paradox-044a31"
   ]
+ },
+ {
+  "slug": "lattafa-delilah",
+  "name": "Lattafa Delilah",
+  "brand": "Lattafa",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Árabe",
+  "family": "Floral frutal cítrica almizclada empolvada",
+  "groups": [
+   "Floral",
+   "Cítrico",
+   "Fresco",
+   "Dulce"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Todo el año",
+  "short": "Lichi, ruibarbo, bergamota y rosa",
+  "description": "Una fragancia femenina, delicada y sofisticada que abre con una combinación chispeante de lichi, ruibarbo y bergamota, aportando una frescura frutal ligeramente ácida. En su corazón, la elegancia de la rosa turca y la peonía se mezcla con el lirio de los valles, creando un bouquet floral romántico y refinado. Su fondo de vainilla, almizcle blanco y cachemira aporta una textura suave, cremosa y ligeramente empolvada que envuelve la piel con delicadeza.",
+  "notes": {
+   "top": "Lichi · Ruibarbo · Bergamota",
+   "heart": "Rosa turca · Peonía · Lirio de los valles",
+   "base": "Vainilla · Almizcle blanco · Cachemira"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 230000
+   }
+  ],
+  "images": [
+   "perfumes/lattafa-delilah-89a5ed",
+   "perfumes/lattafa-delilah-00c4c3"
+  ]
+ },
+ {
+  "slug": "rayhaan-elixir",
+  "name": "Rayhaan Elixir",
+  "brand": "Rayhaan",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Oriental amaderada aromática ambarada avainillada",
+  "groups": [
+   "Dulce"
+  ],
+  "occasions": [
+   "Noche",
+   "Oficina"
+  ],
+  "season": "Otoño, Invierno, Primavera",
+  "short": "Menta, bergamota, lavanda, vainilla y haba tonka",
+  "description": "Una fragancia cálida y sofisticada que combina la frescura estimulante de la menta y la bergamota con el carácter aromático de la lavanda. Su corazón de benjuí aporta un matiz balsámico y ligeramente dulce, mientras que su fondo de vainilla y haba tonka envuelve la composición con una dulzura cremosa, cálida y sensual. Una fragancia elegante, envolvente y de gran personalidad.",
+  "notes": {
+   "top": "Menta · Bergamota",
+   "heart": "Benjuí · Lavanda",
+   "base": "Vainilla · Haba tonka"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 220000
+   }
+  ],
+  "images": [
+   "perfumes/rayhaan-elixir-7f5f18",
+   "perfumes/rayhaan-elixir-dbeff4"
+  ]
+ },
+ {
+  "slug": "rasasi-hawas-malibu",
+  "name": "Hawas Malibu",
+  "brand": "Rasasi",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Frutal cítrica ambarada amaderada aromática",
+  "groups": [],
+  "occasions": [],
+  "season": "Todo el año",
+  "short": "",
+  "description": "",
+  "notes": {
+   "main": ""
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 250000
+   }
+  ],
+  "images": []
  }
 ]

@@ -2188,12 +2188,42 @@
   "sizes": [
    {
     "ml": 100,
-    "price": 260000
+    "price": 250000
    }
   ],
   "images": [
    "perfumes/jean-lowe-inmortal-7cb40d",
    "perfumes/jean-lowe-inmortal-41e33a"
   ]
+ },
+ {
+  "slug": "lattafa-emeer",
+  "name": "Lattafa Emeer",
+  "brand": "Lattafa",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Amaderada aromática cítrica especiada",
+  "groups": [
+   "Cítrico",
+   "Amaderado",
+   "Fresco"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Todo el año",
+  "short": "",
+  "description": "",
+  "notes": {
+   "main": ""
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 260000
+   }
+  ],
+  "images": []
  }
 ]

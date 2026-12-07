@@ -2405,5 +2405,174 @@
    "perfumes/rasasi-hawas-malibu-1241fe",
    "perfumes/rasasi-hawas-malibu-7f26e1"
   ]
+ },
+ {
+  "slug": "lattafa-victoria",
+  "name": "Lattafa Victoria",
+  "brand": "Lattafa",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Floral frutal gourmand cítrica avainillada",
+  "groups": [
+   "Dulce",
+   "Cítrico"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano",
+  "short": "Tarta de limón con merengue, neroli y vainilla",
+  "description": "Una fragancia dulce, luminosa y cautivadora que combina el aroma irresistible de una tarta de limón con merengue, aportando una apertura cítrica, cremosa y azucarada. En su corazón, el neroli introduce una delicada elegancia floral que equilibra la dulzura inicial. Finalmente, la vainilla envuelve la composición con una sensación cálida, suave y reconfortante, dejando una estela gourmand, cremosa y sofisticada.",
+  "notes": {
+   "top": "Tarta de limón con merengue",
+   "heart": "Neroli",
+   "base": "Vainilla"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 220000
+   }
+  ],
+  "images": [
+   "perfumes/lattafa-victoria-d5a155",
+   "perfumes/lattafa-victoria-b33e42"
+  ]
+ },
+ {
+  "slug": "lattafa-qimmah",
+  "name": "Lattafa Qimmah",
+  "brand": "Lattafa",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Árabe",
+  "family": "Oriental floral gourmand avainillada amaderada",
+  "groups": [
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [],
+  "season": "Otoño, Invierno, Primavera",
+  "short": "Almendra, café, jazmín, tuberosa, vainilla y cacao",
+  "description": "Una fragancia femenina cálida, elegante y envolvente que abre con una combinación cremosa de almendras y café, aportando un carácter ligeramente tostado y gourmand. En su corazón, el jazmín y la tuberosa se fusionan con la suavidad del haba tonka, creando una sensación floral blanca, dulce y sofisticada. Su fondo de vainilla, cacao y sándalo aporta profundidad, cremosidad y una estela cálida y sensual.",
+  "notes": {
+   "top": "Almendra · Café",
+   "heart": "Jazmín · Tuberosa · Haba tonka",
+   "base": "Vainilla · Cacao · Sándalo"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 220000
+   }
+  ],
+  "images": [
+   "perfumes/lattafa-qimmah-0a7c1b",
+   "perfumes/lattafa-qimmah-813a46"
+  ]
+ },
+ {
+  "slug": "lattafa-atheeri",
+  "name": "Lattafa Atheeri",
+  "brand": "Lattafa",
+  "type": "ORIGINAL",
+  "gender": "Mujer",
+  "line": "Árabe",
+  "family": "Floral gourmand avainillada ambarada",
+  "groups": [
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Día",
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Otoño",
+  "short": "Flor de la pasión, rocío, orquídea, jazmín y vainilla",
+  "description": "Una fragancia femenina delicada, luminosa y envolvente que combina la frescura acuosa del rocío con el carácter exótico de la flor de la pasión. Su corazón floral de orquídea y jazmín aporta elegancia, suavidad y feminidad. Finalmente, su fondo de vainilla cremosa y maderas ambaradas deja una estela dulce, cálida y sofisticada. Una composición ideal para quienes disfrutan de aromas florales suaves con un toque gourmand.",
+  "notes": {
+   "top": "Flor de la pasión · Gotas de rocío",
+   "heart": "Orquídea · Jazmín",
+   "base": "Vainilla · Maderas ambaradas"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 280000
+   }
+  ],
+  "images": [
+   "perfumes/lattafa-atheeri-ff461d",
+   "perfumes/lattafa-atheeri-e0c217"
+  ]
+ },
+ {
+  "slug": "rayhaan-italia",
+  "name": "Rayhaan Italia",
+  "brand": "Rayhaan",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Oriental amaderada aromática gourmand avainillada",
+  "groups": [
+   "Dulce",
+   "Cítrico"
+  ],
+  "occasions": [],
+  "season": "Otoño, Invierno, Primavera",
+  "short": "Lavanda, bergamota, miel, canela, tabaco y vainilla",
+  "description": "Una fragancia cálida, elegante y envolvente que combina la frescura aromática de la lavanda con la luminosidad cítrica de la bergamota y el limón. Su corazón revela una mezcla seductora de miel, canela, cashmeran y jazmín sambac, creando una sensación dulce, especiada y cremosa. En el fondo, la hoja de tabaco, la vainilla y el haba tonka aportan profundidad, calidez y una estela sofisticada con un carácter gourmand irresistible.",
+  "notes": {
+   "top": "Lavanda · Bergamota · Limón",
+   "heart": "Miel · Canela · Cashmeran · Jazmín sambac",
+   "base": "Hoja de tabaco · Vainilla · Haba tonka"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 260000
+   }
+  ],
+  "images": [
+   "perfumes/rayhaan-italia-435fca",
+   "perfumes/rayhaan-italia-a7f115"
+  ]
+ },
+ {
+  "slug": "afnan-turathi-eletric",
+  "name": "Turathi Electric",
+  "brand": "Afnan",
+  "type": "ORIGINAL",
+  "gender": "Unisex",
+  "line": "Árabe",
+  "family": "Cítrica frutal amaderada almizclada ambarada",
+  "groups": [
+   "Cítrico",
+   "Fresco",
+   "Dulce",
+   "Amaderado"
+  ],
+  "occasions": [
+   "Oficina"
+  ],
+  "season": "Primavera, Verano, Otoño",
+  "short": "Bergamota, pomelo rosado, pera, mandarina y vainilla",
+  "description": "Una fragancia fresca, luminosa y moderna que abre con una explosión cítrica y afrutada de bergamota, pomelo rosado, pera y mandarina. Su corazón combina la jugosidad de la manzana con la elegancia del cedro y la delicadeza floral del azahar. Finalmente, su fondo de vainilla, ámbar seco, almizcle y ambroxan aporta una calidez suave, limpia y envolvente, dejando una estela fresca, sofisticada y versátil.",
+  "notes": {
+   "top": "Bergamota · Pomelo rosado · Pera · Mandarina",
+   "heart": "Manzana · Cedro · Flor de azahar",
+   "base": "Vainilla · Ámbar seco · Almizcle · Ambroxan"
+  },
+  "sizes": [
+   {
+    "ml": 90,
+    "price": 280000
+   }
+  ],
+  "images": [
+   "perfumes/afnan-turathi-eletric-f36651",
+   "perfumes/afnan-turathi-eletric-e32998"
+  ]
  }
 ]

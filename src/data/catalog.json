@@ -2574,5 +2574,36 @@
    "perfumes/afnan-turathi-eletric-f36651",
    "perfumes/afnan-turathi-eletric-e32998"
   ]
+ },
+ {
+  "slug": "212-vip-black",
+  "name": "212 Vip Black",
+  "brand": "Carolina Herrea",
+  "type": "INSPIRACIÓN",
+  "gender": "Hombre",
+  "line": "Diseñador",
+  "family": "Aromática ambarada amaderada gourmand",
+  "groups": [
+   "Dulce"
+  ],
+  "occasions": [],
+  "season": "Otoño, Invierno, Primavera",
+  "short": "Absenta, lavanda, cuero negro y vainilla",
+  "description": "Una fragancia masculina intensa, atrevida y seductora que combina la frescura herbal y ligeramente amarga de la absenta con el carácter aromático de la lavanda. Su corazón de cuero negro aporta profundidad, elegancia y un matiz oscuro y sensual. Finalmente, la vainilla y el almizcle crean un fondo cálido, dulce y envolvente que deja una estela magnética y sofisticada. Ideal para hombres que buscan destacar especialmente durante la noche.",
+  "notes": {
+   "top": "Absenta",
+   "heart": "Lavanda · Cuero negro",
+   "base": "Vainilla · Almizcle"
+  },
+  "sizes": [
+   {
+    "ml": 100,
+    "price": 130000
+   }
+  ],
+  "images": [
+   "perfumes/212-vip-black-8ed25e",
+   "perfumes/212-vip-black-b1cd39"
+  ]
  }
 ]
